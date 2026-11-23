@@ -4,8 +4,9 @@ set -eufo pipefail
 {{ if eq .chezmoi.osRelease.id "debian" -}}
 sudo apt-get update
 
-if apt-cache policy eza | grep -q 'Candidate: [^(]'; then
-    # eza is already available (official repo on newer Debian, or gierens already added)
+candidate="$(LC_ALL=C apt-cache policy eza | awk '/Candidate:/ {print $2}')"
+
+if [ -n "$candidate" ] && [ "$candidate" != "(none)" ]; then
     sudo apt-get install -y eza
 else
     sudo apt-get install -y gpg wget

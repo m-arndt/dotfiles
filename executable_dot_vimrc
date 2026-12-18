@@ -1,4 +1,3 @@
-set visualbell
 set number
 set autoindent
 set ruler
@@ -27,4 +26,6 @@ call plug#end()
 
 colorscheme codedark
 let g:airline_theme = 'codedark'
+
+set belloff=all
 

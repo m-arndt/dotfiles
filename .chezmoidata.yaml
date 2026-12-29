@@ -1,6 +1,6 @@
 packages:
-  apt: [zsh, jq, fzf, tmux, vim, git]
-  dnf: [zsh, jq, fzf, tmux, vim, eza, git]
+  apt: [zsh, jq, fzf, tmux, vim, git, starship]
+  dnf: [zsh, jq, fzf, tmux, vim, eza, git, starship]
   pacman:
     - zsh
     - jq
@@ -9,6 +9,7 @@ packages:
     - vim
     - eza
     - git
+    - starship
   gentoo:
     - app-shells/zsh
     - app-misc/jq
@@ -17,3 +18,4 @@ packages:
     - app-editors/vim
     - sys-apps/eza
     - dev-vcs/git
+    - app-shells/starship

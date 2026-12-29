@@ -17,7 +17,7 @@ else
     sudo apt-get update
     sudo apt-get install -y eza
 fi
-{{ else if or (eq .chezmoi.osRelease.id "fedora") (eq .chezmoi.osRelease.id "arch") (eq .chezmoi.osRelease.id "endeavouros") -}}
+{{ else if or (eq .chezmoi.osRelease.id "fedora") (eq .chezmoi.osRelease.id "arch") (eq .chezmoi.osRelease.id "endeavouros") (eq .chezmoi.osRelease.id "gentoo") -}}
 # eza is already installed via the shared package list on this distro
 exit 0
 {{ else -}}

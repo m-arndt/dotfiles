@@ -8,6 +8,8 @@ sudo apt-get install -y {{ .packages.apt | join " " }}
 sudo dnf install -y {{ .packages.dnf | join " " }}
 {{ else if or (eq .chezmoi.osRelease.id "arch") (eq .chezmoi.osRelease.id "endeavouros") -}}
 sudo pacman -Syu --noconfirm {{ .packages.pacman | join " " }}
+{{ else if or (eq .chezmoi.osRelease.id "gentoo") -}}
+sudo emerge --ask --noreplace {{ .packages.gentoo | join " " }}
 {{ else -}}
 echo "Unsupported distro: {{ .chezmoi.osRelease.id }}" >&2
 exit 1

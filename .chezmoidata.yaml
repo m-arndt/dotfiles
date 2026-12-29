@@ -1,4 +1,19 @@
 packages:
   apt: [zsh, jq, fzf, tmux, vim, git]
   dnf: [zsh, jq, fzf, tmux, vim, eza, git]
-  pacman: [zsh, jq, fzf, tmux, vim, eza, git]
+  pacman:
+    - zsh
+    - jq
+    - fzf
+    - tmux
+    - vim
+    - eza
+    - git
+  gentoo:
+    - app-shells/zsh
+    - app-misc/jq
+    - app-shells/fzf
+    - app-misc/tmux
+    - app-editors/vim
+    - sys-apps/eza
+    - dev-vcs/git
